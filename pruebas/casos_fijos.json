@@ -1,0 +1,602 @@
+[
+ {
+  "texto": "No es una mala opción el secador de pelo, pero tampoco sería mi primera recomendación.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Todo perfecto con la parka, salvo que nunca pude usarla.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Qué alegría recibir el televisor con una pieza rota desde la fábrica.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Qué buen negocio: pagué por el juego de sábanas y recibí algo de pésima calidad.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Quedé molesto con la cámara web; la descripción ocultaba problemas importantes.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "La calidad del colchón parece correcta para su categoría.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "El acabado de la chaqueta se siente cuidado; los detalles justifican la compra.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Frente a lo que ya tenía, el disco duro externo ofrece cambios mínimos.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Fue una compra para una necesidad ocasional y el juego de sábanas cumple con lo mínimo.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "La oferta del disco duro externo fue real; pagué menos y recibí buena calidad.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Me gustó el diseño del ventilador, aunque el acabado podría estar mejor.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "La calidad de la lámpara fue bastante peor de lo que mostraban las fotos.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "La oferta de la almohada fue real; pagué menos y recibí buena calidad.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "En mi opinión, Es feo por fuera, aunque funciona extraordinariamente bien. Por mi experiencia.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "La atención para comprar el ventilador fue correcta, aunque poco personalizada.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "No hay forma de justificar la mala calidad del ventilador.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Configuré el monitor sin complicaciones y el rendimiento ha sido excelente.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "A la semana de comprar la cafetera aparecieron fallas que no tenía al principio.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Este artículo debería mejorar mucho para competir; el juego de sábanas no está a la altura.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Me llegó una solicitud para evaluar el mouse, pero aún no lo uso.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Aunque no era caro, la tablet no vale la pena.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Pasaron las primeras semanas y sigo pensando que la sartén fue una gran decisión.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "El vendedor respondió lo que pregunté sobre la plancha, sin agregar recomendaciones.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Por fuera la cámara web se veía bien, por dentro la calidad deja mucho que desear.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Todavía no encuentro ventajas claras de la cámara web respecto de otras opciones.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "El equipo de postventa respondió todas mis consultas sobre el horno eléctrico con mucha claridad.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Prefería otra marca, pero al final el microondas terminó gustándome más.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Compraría de nuevo el monitor por su calidad y rendimiento.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Compré el notebook y jamás me enviaron la boleta que necesitaba para la garantía.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "El color del notebook era ligeramente distinto a la foto, pero me gustó aún más.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Qué basura de calidad. Eso nomás.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Llegó el día previsto, pero la licuadora no correspondía a lo que pedí.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Por su precio, el termo está bien, pero nada justifica recomendarlo especialmente.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Oye, Maldito producto defectuoso, perdí la plata. Por mi experiencia.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Me llegó el balón de fútbol, pero aún no lo pruebo.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Sinceramente, Me gustó el color, pero la calidad resultó nefasta.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "El equipo de postventa respondió todas mis consultas sobre el hervidor con mucha claridad.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Quedé molesto con la plancha; la descripción ocultaba problemas importantes.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Hay cosas que me agradan del termo, otras no tanto; sigo indeciso.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "bien pero nada fuera d lo comun Por mi experiencia.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "La compra de la parka salió mala; no la recomendaría a nadie.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "De verdad, masomenos, sirve para lo basico",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Me preocupaba la calidad de la botella deportiva por el precio bajo; no tenía motivo.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Pensé que sería una lesera, pero la bicicleta es súper útil.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Parecía de mala calidad, y al probarlo resultó excelente. Eso nomás.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Ni siquiera el despacho complicado empañó lo satisfecho que quedé con el ventilador.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "No es cierto que la parka cumpla lo publicado en la ficha.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Configuré el televisor sin complicaciones y el rendimiento ha sido excelente.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Pésimo, qué vergüenza. Por mi experiencia.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "No hay por dónde salvar esta basura de la mesa.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Después de varias semanas usando la lámpara, sigo satisfecho con la compra.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Este artículo debería mejorar mucho para competir; el celular no está a la altura.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "No tengo motivos para quejarme de la parka, ni razones para destacarlo.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Al principio la freidora de aire cumplía, pero dejó de servir a los pocos días.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "El despacho de la plancha a mi región fue rápido y sin costos inesperados.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "No me encantó el horno eléctrico, pero tampoco me decepcionó.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Lo peor de la tablet es que parece resistente, pero falla muy rápido.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Hay cosas que me agradan del hervidor, otras no tanto; sigo indeciso.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "100 porciento conforme con la cámara web",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Por fin algo que sirve. La verdad.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "El uso de la almohada terminó siendo frustrante en lugar de práctico.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Me gustó el diseño de la almohada, aunque el acabado podría estar mejor.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "El vendedor respondió lo que pregunté sobre la olla arrocera, sin agregar recomendaciones.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Antes de opinar quiero usar la plancha por más tiempo.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "En mi opinión, q rico comprar algo q de verdad sirve Eso nomás.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "El parlante perdió estabilidad en la conexión y empezó a fallar seguido.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "El tamaño de la chaqueta es adecuado, aunque ocupa algo más de espacio del previsto.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Sinceramente, Es un desastre de artículo, una vergüenza. La verdad.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Se lo presté a un familiar y también quedó feliz con la sartén.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "No encuentro una ventaja determinante del parlante sobre la competencia.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Me alegra haber elegido la tablet en lugar de la otra opción.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "El acabado de la cámara web parece descuidado y se deteriora con facilidad.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "No es que la mesa tenga un detalle pequeño: tiene fallas importantes.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "La compra de la aspiradora salió mala; no la recomendaría a nadie.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Nada de lo que probé con el mouse fue especialmente bueno o malo.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Aunque el despacho atrasó, la mesa salió impecable.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "La oferta del monitor fue pequeña y no cambió mucho mi evaluación.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Al tercer uso del juego de sábanas entendí por qué otros clientes se quejaban.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "El precio del secador de pelo era conveniente, aunque terminó siendo plata perdida.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Me gustó la presentación y la calidad del microondas desde que abrí el paquete.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Nunca había comprado esta marca, pero el colchón me dejó una impresión excelente.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "El material del ventilador se siente de baja calidad para ese precio.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "La ficha de la lámpara parecía completa, pero omitía una limitación fundamental.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "La tienda fue amable con mi compra del disco duro externo, aunque tardó en responder.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "El seguimiento del pedido de la aspiradora fue transparente de principio a fin.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "La apariencia del router me gustó mucho; su desempeño fue decepcionante.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "No puedo decir que el balón de fútbol sea excelente ni que sea pésimo.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Buscaba algo práctico, y el ventilador cumplió de sobra mis expectativas.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "El precio final del monitor coincidió con lo informado; quedé conforme.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "De verdad, Una mierda cara y defectuosa, pésima decisión. Eso nomás.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "100 porciento conforme con la olla arrocera",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Me enviaron la documentación del parlante sin retrasos ni detalles adicionales.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Con el televisor todo fue bastante estándar, desde la compra hasta el uso.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Por fin encontré la impresora a un valor razonable y con excelente resultado.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Si tuviera que elegir entre dos modelos comunes, el juego de sábanas sería uno más.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Me dieron una atención excelente durante la compra de la cámara web.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Sinceramente, Una vergüenza la atención al cliente, pésimo trato. La verdad.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "El color de la impresora era ligeramente distinto a la foto, pero me gustó aún más.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Intenté adaptarme a la lámpara, pero sigue siendo incómodo de usar.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Tuve que reemplazar la mesa antes de lo razonable por su mala calidad.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "La caja del router llegó cerrada y no he revisado el contenido.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Por el mismo precio había opciones bastante mejores que el notebook.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Al reclamar por la licuadora, me respondieron con mensajes automáticos que no ayudaron.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Nunca pude utilizar la chaqueta de la manera indicada en la descripción.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Tal vez la bicicleta mejore con el tiempo, todavía no lo tengo claro.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "El condenado el mouse me sorprendió para bien.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Me deja indiferente. Eso nomás.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "De verdad, Ahí no más.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Pensé en devolver el cargador, pero solo porque me dieron ganas de comprar dos.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "El uso del ventilador es sencillo, aunque requiere acostumbrarse a ciertos detalles.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Nada de lo anunciado sobre la aspiradora coincidió con mi experiencia.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Tengo el escritorio guardado; cuando pruebe el producto podré dar una opinión.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Tuve productos similares, pero ninguno me dejó tan satisfecho como la almohada.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Aún no pruebo el balón de fútbol en todas las situaciones para las que lo compré.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "El precio final de la licuadora coincidió con lo informado; quedé conforme.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "No sirve para nada. Por mi experiencia.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Sin grandes sorpresas. Por mi experiencia.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Me gustó la presentación y la calidad de la almohada desde que abrí el paquete.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Puta, pensé que destacaría más, pero es decente. La verdad.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Me preocupaba la calidad de la freidora de aire por el precio bajo; no tenía motivo.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Me enviaron la documentación del microondas sin retrasos ni detalles adicionales.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "No me decepcionó en absoluto la compra de la mesa.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Al tercer uso de la polera entendí por qué otros clientes se quejaban.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "La cagó lo bien que quedó, excelente producto.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "El material de la olla arrocera se siente de baja calidad para ese precio.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "Probé otras opciones y el secador de pelo no se destacó ni para bien ni para mal.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Ayer recibí el televisor y todavía no abrí el paquete.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "No lo cambiaría por otra alternativa: la botella deportiva me ha funcionado muy bien.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Es la primera vez que compro la polera y todavía estoy comparando.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "El diseño de el televisor es espantoso y el material peor.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "En uso diario el hervidor ha dado resultados estupendos.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "La orientación antes de comprar la batidora fue precisa; se agradece ese trato.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Lo que más destaco del secador de pelo es que hace sencilla la tarea para la que lo compré.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "No es una maravilla la olla arrocera, pero tampoco una mala compra.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Me habían hablado de la chaqueta, pero no sé si coincide con mi experiencia.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "El pedido de la sartén siguió el procedimiento habitual, sin sorpresas.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Comparado con lo que tenía antes, la bicicleta ofrece una experiencia mucho mejor.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Hay cosas que me agradan del balón de fútbol, otras no tanto; sigo indeciso.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Pedí información adicional sobre la lámpara; la respuesta fue correcta y breve.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "La entrega demoró, pero el escritorio llegó dentro de lo razonable.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "No me decepcionó en absoluto la compra de la polera.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "Es una alternativa más dentro de la categoría; el microondas no sobresale.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Pese a mis dudas iniciales, el disco duro externo nunca presentó problemas.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "El equipo de postventa respondió todas mis consultas sobre el colchón con mucha claridad.",
+  "esperado": "bueno"
+ },
+ {
+  "texto": "El valor de la plancha no tiene relación con la mala calidad recibida.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "No todo fue malo con la cámara web: el envío llegó a tiempo, aunque el producto no servía.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "En mi opinión, Llegó temprano, lástima que estaba completamente dañado. La verdad.",
+  "esperado": "malo"
+ },
+ {
+  "texto": "el servicio fue horrible y la parka no anda",
+  "esperado": "malo"
+ },
+ {
+  "texto": "El vendedor respondió lo que pregunté sobre el microondas, sin agregar recomendaciones.",
+  "esperado": "neutro"
+ },
+ {
+  "texto": "Desde que llegó el colchón, no he tenido ningún inconveniente.",
+  "esperado": "bueno"
+ }
+]

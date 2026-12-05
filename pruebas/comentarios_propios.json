@@ -1,0 +1,52 @@
+[
+ {
+  "texto": "La wea fea",
+  "esperado": "malo",
+  "observacion": "Evaluación externa 1"
+ },
+ {
+  "texto": "Nefasto el producto",
+  "esperado": "malo",
+  "observacion": "Evaluación externa 2"
+ },
+ {
+  "texto": "Muy de mala calidad el producto",
+  "esperado": "malo",
+  "observacion": "Evaluación externa 3"
+ },
+ {
+  "texto": "Me da asco con solo verlo",
+  "esperado": "malo",
+  "observacion": "Evaluación externa 4"
+ },
+ {
+  "texto": "El producto debería de contar con más algodón para tener más calidad, pero dentro de lo que cabe esta decente.",
+  "esperado": "neutro",
+  "observacion": "Evaluación externa 5"
+ },
+ {
+  "texto": "Esta wea es buenísima, la compraría otra vez",
+  "esperado": "bueno",
+  "observacion": "Evaluación externa 6"
+ },
+ {
+  "texto": "Excelente calidad, sí claro, se rompió al primer uso",
+  "esperado": "malo",
+  "observacion": "Evaluación externa 7"
+ },
+ {
+  "texto": "Cumple lo prometido, pero la tela podría ser más suave",
+  "esperado": "neutro",
+  "observacion": "Evaluación externa 8"
+ },
+ {
+  "texto": "Qué maravilla de equipo, funciona impecable",
+  "esperado": "bueno",
+  "observacion": "Evaluación externa 9"
+ },
+ {
+  "texto": "El pedido llegó, no lo he probado todavía",
+  "esperado": "neutro",
+  "observacion": "Evaluación externa 10"
+ }
+]

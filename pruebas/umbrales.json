@@ -1,0 +1,8 @@
+{
+ "_comentario": "Umbrales del pipeline. Justifiquenlos en el informe: el de accuracy sale del criterio de calidad (2 pp bajo la base, con holgura por el tamano del subconjunto), el de p95 del criterio de velocidad y el de tamano del criterio de recursos (50 % de la referencia TFLite float32).",
+ "accuracy_minima": 0.92,
+ "latencia_p95_maxima_ms": 20.0,
+ "tamano_maximo_kb": 445.4,
+ "referencia_tflite_f32_kb": 890.8828125,
+ "accuracy_base": 0.9655555555555555
+}

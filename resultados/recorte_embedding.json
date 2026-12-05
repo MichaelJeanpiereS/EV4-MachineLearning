@@ -1,0 +1,31 @@
+{
+  "ONNX recortado": {
+    "variante": "ONNX + Embedding recortado (1258 filas)",
+    "archivo": "modelo_recortado.onnx",
+    "nombre_entrada": "entrada",
+    "accuracy": 0.9655555555555555,
+    "delta_accuracy_pp": 0.0,
+    "parametros": 57059,
+    "misma_clase_que_keras": true,
+    "tamano_kb": 242.8193359375,
+    "tamano_gzip_kb": 210.234375,
+    "porcentaje_vs_referencia": 27.3,
+    "latencia_media_ms": 1.0528565002096002,
+    "latencia_p95_ms": 1.4381950000824872,
+    "sin_perdida": true,
+    "necesita_tensorflow_en_produccion": false
+  },
+  "TFLite recortado dr": {
+    "variante": "TFLite dynamic range + Embedding recortado",
+    "archivo": "modelo_recortado_dr.tflite",
+    "necesita_select_tf_ops": false,
+    "accuracy": 0.9655555555555555,
+    "delta_accuracy_pp": 0.0,
+    "parametros": 57059,
+    "tamano_kb": 74.4296875,
+    "tamano_gzip_kb": 58.5810546875,
+    "porcentaje_vs_referencia": 8.4,
+    "latencia_media_ms": 0.12161800033936743,
+    "latencia_p95_ms": 0.12469999674067367
+  }
+}

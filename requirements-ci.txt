@@ -1,0 +1,8 @@
+# Servidor y pipeline de CI: solo inferencia, SIN TensorFlow
+onnxruntime==1.29.*
+numpy
+fastapi
+uvicorn[standard]
+pydantic>=2
+pytest
+httpx

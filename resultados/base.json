@@ -1,0 +1,31 @@
+{
+  "equipo": {
+    "sistema": "Windows 10",
+    "procesador": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "python": "3.11.9",
+    "nucleos_logicos": 12,
+    "hilos_usados": 1,
+    "memoria_gb": 15.9
+  },
+  "variante": "Base (.keras EV3)",
+  "accuracy": 0.9655555555555555,
+  "accuracy_nucleo": 0.9655555555555555,
+  "parametros": 224803,
+  "vocabulario": 1258,
+  "embedding_filas_sin_uso": 5242,
+  "tamano_keras_kb": 2696.6591796875,
+  "tamano_referencia_tflite_f32_kb": 890.8828125,
+  "tamano_referencia_tflite_f32_gzip_kb": 812.01171875,
+  "latencia_media_ms": 1.2110004997521173,
+  "latencia_p95_ms": 1.3288600028317887,
+  "latencia_nucleo_media_ms": 1.370129499664472,
+  "latencia_nucleo_p95_ms": 1.487525003176415,
+  "criterios": {
+    "accuracy_minima": 0.9456,
+    "p95_maxima_ms": 20.0,
+    "tamano_maximo_kb": 445.4
+  },
+  "tflite_f32_accuracy": 0.9655555555555555,
+  "tflite_f32_latencia_media_ms": 0.13465550007822458,
+  "tflite_f32_latencia_p95_ms": 0.2049399961833842
+}

@@ -1,0 +1,8 @@
+{
+  "comentarios_identicos": 900,
+  "total_comentarios": 900,
+  "accuracy_textvectorization": 0.9655555555555555,
+  "accuracy_vectorizador_propio": 0.9655555555555555,
+  "casos_borde": 12,
+  "fallos": 0
+}

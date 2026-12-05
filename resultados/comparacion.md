@@ -1,0 +1,12 @@
+| Variante                                            | Accuracy X_test | Δ vs base (pp) | Tamaño (KB) | Tamaño gzip (KB) | % vs referencia | Latencia media (ms) | Latencia p95 (ms) | ¿Cumple los 3 criterios? |
+|-----------------------------------------------------|-----------------|----------------|-------------|------------------|-----------------|---------------------|-------------------|--------------------------|
+| Base (.keras EV3, incluye optimizador)              | 0.9656          | 0.00           | 2696.7      | —                | —               | 1.21                | 1.33              | (referencia)             |
+| Núcleo Keras (entrada int32, sin vectorizador)      | 0.9656          | 0.00           | —           | —                | —               | 1.37                | 1.49              | (referencia)             |
+| TFLite float32 sin optimizar (referencia de tamaño) | 0.9656          | 0.00           | 890.9       | 812.0            | 100.0           | 0.13                | 0.20              | (referencia)             |
+| TFLite dynamic range                                | 0.9656          | 0.00           | 238.2       | 183.4            | 26.7            | 0.12                | 0.12              | Sí                       |
+| TFLite float16                                      | 0.9656          | 0.00           | 453.1       | 403.1            | 50.9            | 0.13                | 0.13              | No: recursos             |
+| Podado 50 % + fine-tuning                           | 0.9922          | 2.67           | 238.2       | 129.2            | 26.7            | 0.12                | 0.13              | Sí                       |
+| Podado 80 % + fine-tuning                           | 0.9811          | 1.56           | 238.5       | 66.7             | 26.8            | 0.12                | 0.12              | Sí                       |
+| ONNX Runtime (float32)                              | 0.9656          | 0.00           | 894.4       | 811.1            | 100.4           | 0.98                | 1.12              | No: recursos             |
+| ONNX + Embedding recortado (1258 filas)             | 0.9656          | 0.00           | 242.8       | 210.2            | 27.3            | 1.05                | 1.44              | Sí                       |
+| TFLite dynamic range + Embedding recortado          | 0.9656          | 0.00           | 74.4        | 58.6             | 8.4             | 0.12                | 0.12              | Sí                       |

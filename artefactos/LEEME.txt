@@ -1,0 +1,20 @@
+Esta carpeta la llenan los scripts de optimizacion/.
+
+Despues de ejecutar 01_base.py en adelante contendra:
+  vocabulario.json          exportado del TextVectorization del modelo de la EV3
+  x_test.npy / y_test.npy   X_test vectorizado (int32) y sus etiquetas
+  x_train.npy / y_train.npy para el fine-tuning de la poda
+  textos_test.npy           los 900 comentarios de prueba en texto
+  nucleo.keras              modelo con entrada int32 (sin TextVectorization)
+  base_float32.tflite       referencia de tamano (TFLite float32 sin optimizar)
+  modelo_dr.tflite          cuantificado dynamic range
+  modelo_f16.tflite         cuantificado float16
+  podado_50.keras/.tflite   poda al 50 % con fine-tuning
+  podado_80.keras/.tflite   poda al 80 % con fine-tuning
+  modelo.onnx               conversion a ONNX
+  nucleo_recortado.keras    Embedding recortado a 1.258 filas
+  modelo_recortado.onnx     ONNX del recortado (candidato a produccion)
+  modelo_recortado_dr.tflite
+
+vocabulario.json ya viene incluido: es el que esta dentro del .keras de la EV3,
+extraido sin necesidad de TensorFlow, por si quieren revisarlo antes de ejecutar.

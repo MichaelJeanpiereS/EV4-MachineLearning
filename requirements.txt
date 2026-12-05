@@ -1,0 +1,14 @@
+# Equipo de desarrollo: mide, optimiza y convierte (necesita TensorFlow)
+tensorflow==2.21.*
+tf2onnx==1.17.*
+onnx
+onnxruntime==1.29.*
+numpy
+pandas
+scikit-learn
+fastapi
+uvicorn[standard]
+pydantic>=2
+pytest
+httpx
+psutil

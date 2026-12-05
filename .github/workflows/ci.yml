@@ -1,0 +1,40 @@
+name: CI del modelo
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Instalar dependencias del servicio
+        run: pip install -r requirements-ci.txt
+
+      - name: Verificar que estan los artefactos del modelo
+        run: |
+          test -f servicio/modelo.onnx || (echo "Falta servicio/modelo.onnx" && exit 1)
+          test -f servicio/vocabulario.json || (echo "Falta vocabulario.json" && exit 1)
+          ls -lh servicio/modelo.onnx servicio/vocabulario.json
+
+      - name: Pruebas del vectorizado
+        run: pytest pruebas/test_vectorizado.py -v
+
+      - name: Pruebas del servicio (formato, accuracy, latencia, tamano)
+        env:
+          N_LATENCIA: 200
+        run: pytest pruebas/test_servicio.py -v -s
+
+      - name: Resumen
+        if: always()
+        run: |
+          echo "### Umbrales del pipeline" >> $GITHUB_STEP_SUMMARY
+          python -c "import json;d=json.load(open('pruebas/umbrales.json'));[print(f'- {k}: {v}') for k,v in d.items() if not k.startswith('_')]" >> $GITHUB_STEP_SUMMARY

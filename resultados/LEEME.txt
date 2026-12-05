@@ -1,0 +1,12 @@
+Aqui escriben los scripts de optimizacion/ sus mediciones:
+
+  base.json                      linea base + equipo + criterios derivados
+  cuantificacion.json            TFLite dynamic range y float16
+  poda.json                      poda 50 % y 80 %, con y sin fine-tuning
+  onnx.json                      ONNX + verificacion contra Keras
+  recorte_embedding.json         variante sin perdida
+  comparacion.csv / .md          tabla unica con los tres criterios
+  verificacion_vectorizado.json  equivalencia con TextVectorization
+  evidencia_servicio.md          GET /salud y los comentarios propios de la EV3
+
+Los valores de estos archivos son los que se pegan en el informe.

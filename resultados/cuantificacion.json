@@ -1,0 +1,28 @@
+{
+  "TFLite dynamic range": {
+    "variante": "TFLite dynamic range",
+    "archivo": "modelo_dr.tflite",
+    "necesita_select_tf_ops": false,
+    "accuracy": 0.9655555555555555,
+    "delta_accuracy_pp": 0.0,
+    "parametros": 224803,
+    "tamano_kb": 238.2421875,
+    "tamano_gzip_kb": 183.431640625,
+    "porcentaje_vs_referencia": 26.7,
+    "latencia_media_ms": 0.12185600007796893,
+    "latencia_p95_ms": 0.12476999654609242
+  },
+  "TFLite float16": {
+    "variante": "TFLite float16",
+    "archivo": "modelo_f16.tflite",
+    "necesita_select_tf_ops": false,
+    "accuracy": 0.9655555555555555,
+    "delta_accuracy_pp": 0.0,
+    "parametros": 224803,
+    "tamano_kb": 453.1484375,
+    "tamano_gzip_kb": 403.1162109375,
+    "porcentaje_vs_referencia": 50.9,
+    "latencia_media_ms": 0.12657350027438952,
+    "latencia_p95_ms": 0.1279049989534542
+  }
+}
